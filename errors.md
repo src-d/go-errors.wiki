@@ -1,6 +1,3 @@
-
-
-# errors
 `import "srcd.works/errors.v0"`
 
 * [Overview](#pkg-overview)
